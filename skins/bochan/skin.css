@@ -11,7 +11,7 @@ body{background:#fff3e4}
 #startHit{left:10%;width:43%}#startLabel{white-space:nowrap;font-size:5cqw}#resetHit,#settingsHit{width:15%;background:linear-gradient(#fffaf4,#ffe2bd);border-color:#e9be91;color:#b77c42;font-size:8cqw}#resetHit{left:56%}#settingsHit{left:74%}#resetHit::after{content:'⟳'}#settingsHit::after{content:'⚙'}
 #settings{position:absolute;z-index:6;left:12%;right:12%;top:29%;padding:3cqw;border:.3cqw solid #e9be91;border-radius:3cqw;background:#fffaf4;color:#966238;box-shadow:0 1cqw 4cqw #b77c4280}#settings h3{font-size:4cqw;margin:0 0 2cqw}.setting-line{display:flex;align-items:center;justify-content:space-between;font-size:3cqw;gap:1cqw;margin:1cqw 0}.setting-line input{width:12cqw;padding:1cqw;font-size:3.4cqw;border:1px solid #e9be91;border-radius:1cqw}.actions{display:flex;justify-content:flex-end;gap:1cqw;margin-top:2cqw}.actions button{font-size:3cqw;padding:1.5cqw 2cqw;border:1px solid #e9be91;border-radius:2cqw;background:white;color:#966238;cursor:pointer}.actions .apply{background:#efa365;color:white}#toast{position:absolute;z-index:7;left:50%;bottom:5%;transform:translateX(-50%);padding:1cqw 2cqw;background:#966238;color:white;border-radius:3cqw;font-size:3cqw;opacity:0;white-space:nowrap;pointer-events:none}#toast.show{opacity:1}
 
-#timer.running::after{content:"";position:absolute;left:41.2%;top:21.1%;width:20%;height:20%;background:url(propeller.svg) center/100% 100% no-repeat;transform-origin:50% 50%;animation:bochanSpin .65s linear infinite;pointer-events:none;z-index:0}#timer.running.paused::after{animation-play-state:paused}@keyframes bochanSpin{to{transform:rotate(360deg)}}
+
 #digits{z-index:1}#digits #minusSign{width:7.2cqw}#minusSign::after{left:1.1cqw;right:1.1cqw}
 
 #digits{position:absolute}#digitValue{position:relative}#digits #minusSign{position:absolute;left:calc(50% - 29.8cqw - 7.2cqw);width:7.2cqw}#minusSign::after{left:1.1cqw;right:1.1cqw}
@@ -20,3 +20,5 @@ body{background:#fff3e4}
 #digitValue{transform:translateX(2.1cqw)}
 #digits #minusSign{left:calc(50% - 29.8cqw - 7.2cqw + 2.1cqw)}
 #stateText::after{content:"";position:absolute;left:15%;bottom:-2.4cqw;width:4.5cqw;height:4.5cqw;background:#fffaf4;border-left:.65cqw solid #e9be91;border-bottom:.65cqw solid #e9be91;transform:skewY(-35deg) rotate(-12deg);border-bottom-left-radius:1cqw;z-index:-1}
+
+#timer.expired::before{background-image:url(expired.svg)}
