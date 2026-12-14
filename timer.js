@@ -12,6 +12,7 @@
  }
  function render(){
   const over=state==='expired'||(state==='paused'&&pausedFrom==='expired');
+  root.dataset.calmArt=String(over&&elapsed>=30);
   root.className=state==='paused'?(over?'expired paused':'running paused'):state;
   root.style.setProperty('--paused-art',getComputedStyle(root).backgroundImage);
   $('stateText').textContent=state==='waiting'?'대기 중':state==='paused'?'일시정지':over?'시간 초과!':'작동 중!';
