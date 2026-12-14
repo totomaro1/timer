@@ -19,7 +19,7 @@ body{background:#fff3e4}
 /* V7: stable digit alignment and speech tail */
 #digitValue{transform:translateX(2.1cqw)}
 #digits #minusSign{left:calc(50% - 29.8cqw - 7.2cqw + 2.1cqw)}
-#stateText::after{content:"";position:absolute;left:15%;bottom:-2.4cqw;width:4.5cqw;height:4.5cqw;background:#fffaf4;border-left:.65cqw solid #e9be91;border-bottom:.65cqw solid #e9be91;transform:skewY(-35deg) rotate(-12deg);border-bottom-left-radius:1cqw;z-index:-1}
+
 
 #timer.expired::before{background-image:url(expired.svg)}
 
@@ -27,4 +27,8 @@ body{background:#fff3e4}
 #timer.running:not(.paused)::before{background-image:url(spinning.svg)}
 #timer.expired[data-calm-art="true"]::before{background-image:url(waiting.svg)}
 #stateText{left:76%;top:31%;width:23%;height:13%;font-size:3.65cqw;border-radius:35%;box-shadow:0 0 0 .25cqw #f7dfc4}
-#stateText::after{left:-2.3cqw;top:24%;bottom:auto;width:3.5cqw;height:3.5cqw;transform:rotate(45deg);border:0;border-left:.65cqw solid #e9be91;border-bottom:.65cqw solid #e9be91;border-radius:0 0 0 .6cqw;z-index:-1}
+
+
+/* V10: rounded status badge without tail */
+#stateText{border-radius:999px}
+#stateText::after{content:none;display:none}
