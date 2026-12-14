@@ -1,0 +1,9 @@
+// Register future skins here; each skin owns its visual CSS and assets.
+const skins=[{id:'kitty',name:'헬로키티',css:'./skins/kitty/skin.css'}];
+const select=document.getElementById('skinSelect');
+const sheet=document.getElementById('skinStyles');
+let active='kitty';
+function chooseSkin(id){const skin=skins.find(s=>s.id===id)||skins[0];sheet.href=skin.css;select.value=skin.id;active=skin.id;try{localStorage.setItem('timer.skin',active)}catch{}}
+for(const skin of skins)select.add(new Option(skin.name,skin.id));
+try{chooseSkin(localStorage.getItem('timer.skin'))}catch{chooseSkin('kitty')}
+select.addEventListener('change',()=>chooseSkin(select.value));
