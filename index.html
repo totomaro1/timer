@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hello Kitty Timer</title>
+<title>타이머</title>
 
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon-192.png">
@@ -13,7 +13,7 @@
 <link rel="stylesheet" id="skinStyles" href="./skins/kitty/skin.css">
 </head>
 <body>
-<main id="timer" class="waiting" aria-label="헬로키티 타이머">
+<main id="timer" class="waiting" aria-label="타이머">
  <div id="digits"><span id="minusSign" aria-hidden="true"></span><span id="digitValue">00:00:30</span></div>
  <svg id="speechOutline" viewBox="0 0 171 93" aria-hidden="true"><defs><linearGradient id="bubbleFill" x2="0" y2="1"><stop stop-color="#fffdfd"/><stop offset="1" stop-color="#fff7fa"/></linearGradient><filter id="bubbleShadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#d87ba6" flood-opacity=".24"/></filter></defs><path d="M40 5 H132 A35 35 0 0 1 132 75 H132 L119 87 Q116 89 114 84 L110 75 H40 A35 35 0 0 1 40 5 Z" fill="url(#bubbleFill)" stroke="#efa7c9" stroke-width="2.6" stroke-linejoin="round" filter="url(#bubbleShadow)"/></svg>
  <div id="stateText">대기 중</div>
@@ -30,7 +30,6 @@
  <div id="toast"></div>
 </main>
 
-<aside id="installPanel" hidden aria-label="앱 설치 안내"><strong>🎀 헬로키티 타이머를 앱으로 설치해 보세요!</strong><div><button id="installApp">앱으로 설치</button><button id="installLater">나중에</button></div><p id="installHelp" hidden>Chrome 또는 Edge 메뉴에서 앱 설치를 선택해 주세요. iPhone/iPad Safari에서는 공유 → 홈 화면에 추가를 선택하세요.</p></aside>
 <script src="./skins.js"></script>
 <script src="./timer.js"></script>
 <script src="./pwa.js"></script>

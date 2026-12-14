@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "헬로키티 타이머",
-  "short_name": "키티 타이머",
+  "name": "타이머",
+  "short_name": "타이머",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",

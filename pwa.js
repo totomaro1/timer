@@ -1,6 +1,4 @@
-
-(()=>{const panel=document.getElementById('installPanel'),help=document.getElementById('installHelp');let promptEvent=null,dismissed=false;const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;const show=()=>{if(!standalone()&&!dismissed)panel.hidden=false};
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptEvent=e;show()});window.addEventListener('appinstalled',()=>{promptEvent=null;panel.hidden=true});
-document.getElementById('installLater').onclick=()=>{dismissed=true;panel.hidden=true};document.getElementById('installApp').onclick=async()=>{if(!promptEvent){help.hidden=false;return}const e=promptEvent;promptEvent=null;try{await e.prompt();const result=await e.userChoice;if(result.outcome==='accepted')panel.hidden=true;else help.hidden=false}catch{help.hidden=false}};
-if(!standalone())show();if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('./sw.js').catch(console.warn);
+(()=>{
+  window.addEventListener('beforeinstallprompt', e => e.preventDefault());
+  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('./sw.js').catch(console.warn);
 })();
