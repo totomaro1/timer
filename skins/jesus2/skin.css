@@ -1,0 +1,23 @@
+body{background:#e7faf5}
+#timer{background:linear-gradient(#effdf8,#dff9f3);border: .8cqw solid #79d9c0;border-radius:9%;box-shadow:inset 0 0 0 .3cqw #b8f1e3;isolation:isolate}
+#timer::before{content:"";position:absolute;left:0;right:0;top:0;height:53%;background:url(waiting.webp) center top/100% 100% no-repeat;z-index:-1}
+#timer.expired::before{background-image:url(expired.webp)}
+#speechOutline{display:none}
+#stateText{position:absolute;left:69%;top:5%;width:29%;height:19%;display:grid;place-items:center;background:#fffaff;border:.65cqw solid #d7a5f3;border-radius:40%;color:#9b58c5;font-size:4.5cqw;font-weight:900;white-space:nowrap;z-index:2;box-shadow:0 0 0 .4cqw #e9cef9}
+#digits{position:absolute;left:12%;width:76%;top:53%;height:18%;display:flex;align-items:center;justify-content:center;background:#fafffc;border:.8cqw solid #83dcc5;border-radius:9cqw;color:#41694e;font-size:12.5cqw;font-weight:900;line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums;box-shadow:0 .6cqw 1cqw #b4e7d8}
+#digitValue{display:flex} .digit-cell{width:7.6cqw;text-align:center}.colon-cell{width:3.6cqw;text-align:center}#minusSign{display:block;position:relative;width:5cqw;height:1em;flex:none;visibility:hidden}#minusSign::after{content:"";position:absolute;left:0;right:1.1cqw;top:46%;height:1.05cqw;border-radius:.22cqw;background:currentColor}#timer.expired #minusSign{visibility:visible}#timer.expired #digits{color:#df3f72}
+#progressTrack{position:absolute;left:8%;width:84%;top:73%;height:5.5%;background:#f3e5fa;border:.7cqw solid white;border-radius:4cqw;overflow:hidden}#progressFill{height:100%;width:var(--progress,100%);background:linear-gradient(#e7bdf9,#bb85e3);border-radius:4cqw;transition:width .25s linear}
+#startHit,#resetHit,#settingsHit{top:81%;height:14%;border:.6cqw solid #6ac9b1;box-shadow:inset 0 .5cqw 0 #ffffff80,0 .5cqw 1cqw #9edbcc;background:linear-gradient(#9ce8d5,#58bfa5);color:white;font-weight:900;font-size:5.5cqw;border-radius:8cqw}
+#startHit{left:10%;width:43%}#startLabel{white-space:nowrap;font-size:5cqw}#resetHit,#settingsHit{width:15%;background:linear-gradient(#fffaff,#e7d0fa);border-color:#cba0ee;color:#a36bce;font-size:8cqw}#resetHit{left:56%}#settingsHit{left:74%}#resetHit::after{content:'⟳'}#settingsHit::after{content:'⚙'}
+#settings{position:absolute;z-index:6;left:12%;right:12%;top:29%;padding:3cqw;border:.3cqw solid #a9dccc;border-radius:3cqw;background:#fafffd;color:#41694e;box-shadow:0 1cqw 4cqw #689b8980}#settings h3{font-size:4cqw;margin:0 0 2cqw}.setting-line{display:flex;align-items:center;justify-content:space-between;font-size:3cqw;gap:1cqw;margin:1cqw 0}.setting-line input{width:12cqw;padding:1cqw;font-size:3.4cqw;border:1px solid #a9dccc;border-radius:1cqw}.actions{display:flex;justify-content:flex-end;gap:1cqw;margin-top:2cqw}.actions button{font-size:3cqw;padding:1.5cqw 2cqw;border:1px solid #a9dccc;border-radius:2cqw;background:white;color:#41694e;cursor:pointer}.actions .apply{background:#70cdb5;color:white}#toast{position:absolute;z-index:7;left:50%;bottom:5%;transform:translateX(-50%);padding:1cqw 2cqw;background:#41694e;color:white;border-radius:3cqw;font-size:3cqw;opacity:0;white-space:nowrap;pointer-events:none}#toast.show{opacity:1}
+/* Jesus 2: independent pastel halo and cherub artwork. */
+body{background:#ece9fa}
+#timer{background:linear-gradient(#e9eafa,#eee7fa);border-color:#9edfdc;box-shadow:inset 0 0 0 .3cqw #d0f4ef}
+#timer::before{height:53%;background-size:100% 100%}
+#stateText{left:75%;top:37%;width:24%;height:14%;border-radius:50%;font-size:3.7cqw;background:#fffaff;box-shadow:0 .3cqw .8cqw #b49bd080}
+#timer.expired #stateText{color:#df3f72}
+#digits{background:#fffaff;border-color:#c9a5ec;color:#8253b0;box-shadow:0 .6cqw 1cqw #cdb8e7}
+#timer.expired #digits{color:#df3f72}
+#progressTrack{background:#dcdcf5}
+#startHit{background:linear-gradient(#e0b8f8,#ae79d9);border-color:#c69be8;box-shadow:inset 0 .5cqw 0 #ffffff80,0 .5cqw 1cqw #c9b3e5}
+#resetHit{background:linear-gradient(#effffc,#b7e8e5);border-color:#9edfdc;color:#509e9a}
